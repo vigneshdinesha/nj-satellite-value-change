@@ -1,6 +1,6 @@
-# project_spec_satellite_value_change
+# nj-satellite-value-change
 
-Spec and supporting work for detecting value change from satellite imagery.
+Detecting property value change across New Jersey from satellite imagery.
 
 ## Overview
 
