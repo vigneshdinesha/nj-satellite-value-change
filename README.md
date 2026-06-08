@@ -2,7 +2,7 @@
 
 A difference-in-differences event study testing whether satellite-derived physical-change signal predicts neighborhood value change earlier than the market prices it. The setup: pick one NJ metro with a discrete dated infrastructure event in 2015–2021 (a NJ Transit station opening), build a parcel-month panel from NJ MOD-IV + Sentinel-2 imagery + HMDA + LEHD + Census + FEMA + FRED, fit a baseline forecaster on permits + price history + macro, then test whether adding imagery-derived features beats that baseline out-of-sample and lets us measure a detection-lead window in months.
 
-The spec is what's in the repo. The build is paused while I'm focused on a more time-sensitive project (Nexus voice agent, in active client conversation). I'll resume this when the year-out push toward quant-research roles begins.
+The spec is what's in the repo. The build is paused while I'm focused on a more time-sensitive project (Eddie voice agent, in active client conversation). I'll resume this when the year-out push toward quant-research roles begins.
 
 ## What's in here
 
@@ -28,7 +28,7 @@ Forward backtest only. Rank-quality metrics (precision@k, lift versus a matched-
 
 ## Honest about the pause
 
-The spec is real, the methodology is checked, the data sources are validated as accessible. What it's missing is code. I started this in late May 2026 and shelved it in June when the Nexus project became time-sensitive. Restoring this is a Year-2 decision and the spec is the source of truth when I do.
+The spec is real, the methodology is checked, the data sources are validated as accessible. What it's missing is code. I started this in late May 2026 and shelved it in June when the Eddie project became time-sensitive. Restoring this is a Year-2 decision and the spec is the source of truth when I do.
 
 ## License
 
